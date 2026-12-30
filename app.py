@@ -70,7 +70,7 @@ cat_cols = meta["cat_cols"]
 num_cols = meta["num_cols"]
 feature_cols = num_cols + cat_cols
 caps = meta["caps_and_medians"]
-options = load_dropdown_options(cat_cols)
+options = meta.get("cat_options") or load_dropdown_options(cat_cols)
 
 # === SIDEBAR ===
 with st.sidebar:
